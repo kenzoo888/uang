@@ -1,0 +1,14 @@
+CARA MEMBUAT APK (gratis, sebaiknya pakai laptop/PC)
+
+1. Ekstrak ZIP ini.
+2. Buat akun di github.com, lalu buat repository baru dan pilih PRIVATE.
+3. Klik "uploading an existing file", seret SEMUA isi folder pasti-habis-android, lalu Commit.
+4. Pastikan file .github/workflows/build.yml ikut terunggah (folder diawali titik
+   sering tersembunyi). Jika tidak ada: Add file > Create new file, ketik nama
+   .github/workflows/build.yml, tempel isi file tersebut, lalu Commit.
+5. Buka tab Actions > Build APK > tunggu sampai centang hijau (beberapa menit).
+6. Di bagian Artifacts, unduh pasti-habis-apk, ekstrak, dapat app-debug.apk.
+7. Kirim ke HP, buka, lalu izinkan "Instal aplikasi tidak dikenal".
+
+Simpan file app/app.keystore. Kunci yang sama diperlukan agar versi berikutnya
+bisa dipasang menimpa versi lama tanpa menghapus data.
